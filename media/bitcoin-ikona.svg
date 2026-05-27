@@ -1,0 +1,9 @@
+<svg version="1.1" viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Icons_Bitcoin" overflow="hidden"><style>
+.MsftOfcThm_MainLight1_Fill {
+ fill:#FFFFFF; 
+}
+.MsftOfcThm_Accent5_Stroke {
+ stroke:#A02B93; 
+}
+</style>
+<path d=" M 61.08 43 C 67.6976 36.3399 67.6632 25.5761 61.003 18.9585 C 58.7948 16.7643 56.0265 15.2187 53 14.49 L 53 5 L 47 5 L 47 14 L 41 14 L 41 5 L 35 5 L 35 14 L 21 14 L 21 20 L 27 20 L 27 76 L 21 76 L 21 82 L 35 82 L 35 91 L 41 91 L 41 82 L 47 82 L 47 91 L 53 91 L 53 82 L 55 82 C 66.0453 81.91 74.9264 72.883 74.8364 61.8377 C 74.7664 53.2577 69.2315 45.6783 61.08 43 Z M 49 20 C 55.0751 20 60 24.9249 60 31 C 60 37.0751 55.0751 42 49 42 L 33 42 L 33 20 Z M 55 76 L 33 76 L 33 48 L 55 48 C 62.732 48 69 54.268 69 62 C 69 69.732 62.732 76 55 76 Z" class="MsftOfcThm_MainLight1_Fill MsftOfcThm_Accent5_Stroke" stroke="#A02B93" stroke-width="1.88235" stroke-dasharray="" stroke-dashoffset="1" stroke-opacity="1" fill="#FFFFFF" fill-opacity="1"/></svg>
